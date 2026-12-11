@@ -29,6 +29,15 @@
 - **Reproducible evaluation.** Official Oxford-IIIT Pet train/test splits, and seeded, replayable corruption manifests so every model sees identical test damage.
 - **Honest scope.** Task 3 (a soft mixture-of-experts) is out of scope and not claimed.
 
+## The app
+
+<div align="center">
+<img src="screenshots/ui_task1.png" width="49%" alt="Universal restoration workspace: input, restored image, error heatmap, SSIM, L1, PSNR and latency">
+<img src="screenshots/ui_task4.png" width="49%" alt="Face-to-sketch workspace: portrait in, style-conditioned sketch out">
+</div>
+
+*Left: restoration with live SSIM, L1, PSNR and latency. Right: face-to-sketch with three selectable styles. Portraits are from public datasets.*
+
 ## Results
 
 ### Universal restoration beat specialist routing
